@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.roadride.com/sitemap.xml
+Sitemap: https://roadride.vercel.app/sitemap.xml

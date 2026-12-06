@@ -34,6 +34,12 @@ Open `index.html` directly in a browser, or serve the folder with any static fil
 npx serve .
 ```
 
+## Deployment
+
+Deployed on Vercel from this repo (static site, no build step — zero config needed). Live at the free Vercel subdomain: **https://roadride.vercel.app**
+
+The domain `roadride.com` is already registered by an unrelated third party (since 2002, parked on GoDaddy) and is not currently owned by Road Ride. `index.html`, `robots.txt` and `sitemap.xml` all point at `roadride.vercel.app` for now — if a custom domain is bought later, update the canonical/OG/Twitter tags in `index.html` and the URLs in `robots.txt` and `sitemap.xml` to match, then add the domain in the Vercel project's Settings → Domains.
+
 ## Notes
 
 - The enquiry form validates input client-side; it is not yet wired to a backend or email service.
