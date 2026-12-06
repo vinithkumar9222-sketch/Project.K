@@ -266,6 +266,7 @@ h3 { font-size: 1.25rem; }
   gap: 80px;
   align-items: start;
 }
+.about-grid > *, .corporate-grid > *, .private-grid > *, .contact-grid > * { min-width: 0; }
 .about-copy p { margin: 20px 0 0; color: var(--grey); }
 .about-copy .lead { margin-top: 20px; color: var(--charcoal); }
 
@@ -578,6 +579,7 @@ h3 { font-size: 1.25rem; }
 }
 
 @media (max-width: 680px) {
+  .btn { white-space: normal; text-align: center; }
   .section { padding: 76px 0; }
   .container { padding: 0 20px; }
   .services-grid { grid-template-columns: 1fr; }
