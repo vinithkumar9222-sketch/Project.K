@@ -102,10 +102,16 @@ h3 { font-size: 1.25rem; }
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 500;
+  transition: box-shadow .3s var(--ease), height .3s var(--ease);
+}
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   background: rgba(255,255,255,0.94);
   backdrop-filter: saturate(180%) blur(10px);
   border-bottom: 1px solid var(--border);
-  transition: box-shadow .3s var(--ease), height .3s var(--ease);
 }
 .site-header.scrolled {
   box-shadow: 0 2px 16px rgba(32,40,32,0.06);
@@ -164,6 +170,9 @@ h3 { font-size: 1.25rem; }
 .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+.main-nav .mobile-cta { display: none; color: var(--white); }
+.main-nav .mobile-cta:hover { color: var(--white); }
 
 /* ==========================================================================
    Hero
@@ -548,13 +557,14 @@ h3 { font-size: 1.25rem; }
   .main-nav.open {
     display: block;
     position: fixed;
-    top: 70px; left: 0; right: 0; bottom: 0;
+    top: 84px; left: 0; right: 0; bottom: 0;
     background: var(--white);
     padding: 24px 32px;
     overflow-y: auto;
   }
+  .site-header.scrolled .main-nav.open { top: 68px; }
   .main-nav.open ul { flex-direction: column; gap: 0; }
-  .main-nav.open a {
+  .main-nav.open ul a {
     display: block;
     padding: 18px 0;
     border-bottom: 1px solid var(--border);
